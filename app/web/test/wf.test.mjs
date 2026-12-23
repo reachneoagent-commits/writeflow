@@ -171,3 +171,20 @@ test("facts: names compare ignoring case; months and titles are not treated as n
   assert.deepEqual(same.missing.names, []);
   assert.equal(compareFacts(o, "Dr. Maria Santos from Ohio said it in March.").ok, false);
 });
+
+test("contrast frames, run-ups and deep sayings are flagged", () => {
+  const ids = (t) => findFlags(t).map((f) => f.id);
+  assert.ok(ids("It's not just a faster build tool. It's a workflow upgrade.").includes("contrast"));
+  assert.ok(ids("This isn’t merely a tool, but a movement.").includes("contrast"));
+  assert.ok(ids("Here's the thing: sharing a folder saves space.").includes("run-up"));
+  assert.ok(ids("Trust is the currency of remote work.").includes("deep-saying"));
+});
+
+test("plain corrections and literal wording are left alone", () => {
+  for (const t of [
+    "We didn't lose the backups. We lost the encryption keys.",
+    "Here's the invoice you asked for.",
+    "The hard part is the wiring behind the panel.",
+    "He was not just tired after the long shift at work.",
+  ]) assert.deepEqual(findFlags(t), [], t);
+});

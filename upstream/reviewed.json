@@ -10,14 +10,14 @@
     "msg": "model files changed"
   },
   "blader": {
-    "sha": "b48c832f0f809c1b5658edbb838c2521b72f2413",
-    "date": "2026-11-10T01:34:24Z",
-    "msg": "Merge pull request #333 from blader/release-4.0.0"
+    "sha": "772ddef05eaca885ea74a24eb3ff56c96a200a3b",
+    "date": "2026-12-19T23:47:45Z",
+    "msg": "Merge pull request #394 from blader/release-v5.0.2"
   },
   "aboudjem": {
-    "sha": "a58df065367550b6ce40ff3f648335018d8e0589",
-    "date": "2026-09-06T18:45:21Z",
-    "msg": "ci: fail the build on an AI attribution trailer"
+    "sha": "0a5f1c8d4d9740d7205a24e462d51bfcaee4463e",
+    "date": "2026-12-16T09:32:17Z",
+    "msg": "docs: plainer changelog and hint wording (reader review)"
   },
   "brandonwise": {
     "sha": "4b9b9bee384aea139f599133d2de1e1ceaee71a3",
